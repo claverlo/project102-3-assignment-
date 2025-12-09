@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Island Cuisine - Book a Table</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Lato", sans-serif;
+        background-color: #fdf7f2;
+        color: #333;
+        line-height: 1.6;
+    }
+
+  
+    header {
+        background-color: #c8c8cc;
+        padding: 25px;
+        text-align: center;
+    }
+
+    header h1 {
+        color: rgb(18, 17, 17);
+        font-size: 42px;
+        font-weight: 900;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        gap: 35px;
+        margin-top: 12px;
+        list-style: none;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: rgb(6, 6, 6);
+        font-weight: bold;
+        font-size: 25px;
+    }
+
+  
+    .reservations {
+        background: white;
+        max-width: 650px;
+        margin: 50px auto;
+        padding: 40px;
+        border-radius: 14px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    }
+
+    .reservations h2 {
+        text-align: center;
+        font-size: 26px;
+        font-weight: 900;
+        margin-bottom: 25px;
+    }
+
+    .form-group {
+        margin-bottom: 22px;
+    }
+
+    .form-group > label {
+        font-weight: 700;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    label i {
+        margin-right: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 14px;
+        border-radius: 8px;
+        border: 1px solid #d3d3d3;
+        background-color: #fafafa;
+        font-size: 15px;
+    }
+
+    textarea {
+        resize: none;
+        min-height: 110px;
+    }
+
+    .radio-option {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        margin: 8px 0;
+        width: fit-content;
+    }
+
+    .radio-option input {
+        transform: scale(1.2);
+    }
+
+    .radio-option label {
+        font-weight: 600;
+    }
+
+    .submit-btn {
+        width: 100%;
+        background-color: #c8c8cc;
+        color: rgb(17, 17, 17);
+        font-size: 18px;
+        font-weight: bold;
+        padding: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    .submit-btn:hover {
+        background-color: #271eda;
+        transform: translateY(-2px);
+        color: white;
+    }
+
+    /*DESKTOP VIEW */
+    @media (min-width: 1200px) {
+        header h1 {
+            font-size: 46px;
+        }
+        .reservations {
+            max-width: 700px;
+        }
+    }
+
+    /* TABLET VIEW */
+    @media (min-width: 601px) and (max-width: 1199px) {
+
+        header h1 {
+            font-size: 38px;
+        }
+
+        .nav-links a {
+            font-size: 22px;
+        }
+
+        .reservations {
+            max-width: 85%;
+            padding: 35px;
+        }
+
+        .reservations h2 {
+            font-size: 25px;
+        }
+    }
+
+    /*PHONE VIEW */
+    @media (max-width: 600px) {
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        .nav-links {
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .nav-links a {
+            font-size: 20px;
+        }
+
+        .reservations {
+            margin: 35px 15px;
+            padding: 25px;
+        }
+
+        .reservations h2 {
+            font-size: 22px;
+        }
+
+        input, select, textarea {
+            font-size: 14px;
+        }
+
+        .submit-btn {
+            font-size: 17px;
+        }
+    }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Island Cuisine <i class="fa-solid fa-utensils"></i></h1>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="book-table.html">Reservations</a></li>
+            <li><a href="order-forms.html">Order</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="reservations">
+
+    <h2><i class="fa-solid fa-calendar-days"></i> Book a Table</h2>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-user"></i> Full Name</label>
+        <input type="text" placeholder="John Smith">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-envelope"></i> Email</label>
+        <input type="email" placeholder="john@email.com">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-phone"></i> Phone</label>
+        <input type="tel" placeholder="123-456-7890">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-users"></i> Number of Guests</label>
+        <input type="number" min="1" max="12" placeholder="1">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-calendar"></i> Date</label>
+        <input type="date">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-clock"></i> Time</label>
+        <input type="time" min="08:00" max="21:00">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-gift"></i> Occasion</label>
+        <select>
+            <option>-- Select --</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Business Meeting</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-chair"></i> Seating Preference</label>
+
+        <div class="radio-option">
+            <input type="radio" name="seat" id="indoor">
+            <label for="indoor">Indoors</label>
+        </div>
+
+        <div class="radio-option">
+            <input type="radio" name="seat" id="outdoor">
+            <label for="outdoor">Outdoors</label>
+        </div>
+
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa-solid fa-comment"></i> Special Requests</label>
+        <textarea placeholder="Let us know if you need anything special!"></textarea>
+    </div>
+
+    <button class="submit-btn">Reserve Now</button>
+
+</div>
+
+</body>
+</html>
